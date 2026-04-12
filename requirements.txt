@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+httpx
+pymongo
+redis
+snownlp
+sentence-transformers
+faiss-cpu
+jieba
+python-dotenv
+apscheduler
+langchain
+langchain-openai

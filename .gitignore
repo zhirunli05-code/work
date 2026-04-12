@@ -7,12 +7,23 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependencies / build artifacts
 node_modules
 dist
 dist-ssr
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 *.local
+
+# Environment files
 .env
 .env.*
+
+# Tooling / local metadata
+.claude/
 
 # Editor directories and files
 .vscode/*
