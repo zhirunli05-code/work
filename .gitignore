@@ -35,3 +35,14 @@ __pycache__/
 *.njsproj
 *.sln
 *.sw?
+.cursor/
+
+# Media files
+*.mp3
+*.MP3
+*.mp4
+*.wav
+*.avi
+
+# Batch files
+*.bat
